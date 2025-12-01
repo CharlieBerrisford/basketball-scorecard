@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+   <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bacasime+Antique&family=Happy+Monkey&family=Oxanium:wght@200..800&display=swap" rel="stylesheet">
+    <title>Scoreboard</title>
+</head>
+<body>
+    <div class="container">
+        <div class="team-column">
+            <h3 class="team-name">HOME</h3>
+            <div class="score-background">
+                    <p id="home-score">0<p>
+            </div>
+            <div class="score-addition-btns">
+                <button class="plus1-btn" onclick="plusOneHome()">+1</button>
+                <button class="plus2-btn" onclick="plusTwoHome()">+2</button>
+                <button class="plus3-btn" onclick="plusThreeHome()">+3</button>
+            </div>
+        </div>
+        <div class="team-column">
+            <h3 class="team-name">GUEST</h3>
+            <div class="score-background">
+                    <p id="guest-score">0</p>
+            </div>
+            <div class="score-addition-btns">
+                <button class="plus1-btn" onclick="plusOneGuest()">+1</button>
+                <button class="plus2-btn" onclick="plusTwoGuest()">+2</button>
+                <button class="plus3-btn" onclick="plusThreeGuest()">+3</button>
+            </div>
+        </div>
+    </div>
+<script src="index.js"></script>
+</body>
+</html>

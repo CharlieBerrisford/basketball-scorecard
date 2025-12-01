@@ -1,0 +1,117 @@
+body {
+    margin: 0;
+    font-family: Oxanium, sans-serif;
+}
+
+.container {
+    display: flex;
+    justify-content: space-around;
+
+    margin: 50px auto;
+
+    background: #1b244a;
+
+    height: 385px;
+    width: 575px;
+}
+
+.team-column {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+
+
+}
+
+.team-name {
+    margin: 50px 20px 0px 20px;
+    font-size: 50px;
+    color: white;
+}
+
+.score-background {
+    background: #080001;
+    height: 120px;
+    width: 155px;
+
+    margin: 20px auto;
+
+    border-radius: 5px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+
+#home-score {
+
+    font-size: 110px;
+    color: #f94f6d;
+
+    width: 155px;
+    height: 120px;
+    text-align: center;
+
+}
+
+
+#guest-score {
+
+    font-size: 110px;
+    color: #f94f6d;
+
+    width: 155px;
+    height: 120px;
+    text-align: center;
+
+}
+
+.plus1-btn {
+    background: #1b244a;
+    color: #9AABD8;
+
+    height: 45px;
+    width: 45px;
+
+    border: 2px solid #9AABD8;
+    border-radius: 5px;
+
+    margin: 20px 5px;
+
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.plus2-btn {
+    background: #1b244a;
+    color: #9AABD8;
+
+    height: 45px;
+    width: 45px;
+
+    border: 2px solid #9AABD8;
+    border-radius: 5px;
+
+    margin: 20px 5px;
+
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.plus3-btn {
+    background: #1b244a;
+    color: #9AABD8;
+
+    height: 45px;
+    width: 45px;
+
+    border: 2px solid #9AABD8;
+    border-radius: 5px;
+
+    margin: 20px 5px;
+
+    font-size: 20px;
+    font-weight: 600;
+}
